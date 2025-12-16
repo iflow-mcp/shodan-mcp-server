@@ -1,8 +1,7 @@
 {
-  "name": "mcp-shodan-server",
+  "name": "@iflow-mcp/mcp-shodan-server",
   "version": "0.2.0",
   "description": "A Model Context Protocol server for comprehensive Shodan API integration with advanced cybersecurity features",
-  "private": true,
   "author": "Cyreslab.ai <contact@cyreslab.ai> (https://cyreslab.ai)",
   "homepage": "https://github.com/Cyreslab-AI/shodan-mcp-server",
   "repository": {
